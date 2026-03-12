@@ -10,7 +10,7 @@ Built using **Python, Streamlit, Scikit-learn, and Plotly**.
 
 Try the application here:
 
-👉 https://manish-dev99-diabetes-prediction-dashboard.streamlit.app
+👉 https://diabetespredictionsytem.streamlit.app/
 
 
 ## 📊 Project Overview
